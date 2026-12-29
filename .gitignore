@@ -5,6 +5,10 @@ bin/
 build/
 *.class
 
+# Datos locales de la aplicación (catálogo, facturas, registro)
+datos/
+dist/datos/
+
 # IntelliJ IDEA
 .idea/
 *.iml
