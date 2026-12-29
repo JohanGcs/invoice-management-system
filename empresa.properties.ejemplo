@@ -1,0 +1,8 @@
+# Datos del negocio que aparecen en el encabezado de cada factura.
+# Copia este archivo como datos/empresa.properties (junto al JAR) y edítalo.
+# El archivo se lee en UTF-8; las claves que falten usan valores de ejemplo.
+nombre=Mi Negocio S.A.S.
+nit=900.000.000-0
+direccion=Calle 1 # 2-3, Bogotá D.C.
+telefono=(601) 000 0000
+correo=contacto@minegocio.co
